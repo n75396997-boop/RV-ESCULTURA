@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Mi Modelo 3D en RV</title>
+  
+  <!-- A-Frame -->
+  <script src="https://aframe.io/releases/1.0.4/aframe.min.js"></script>
+</head>
+<body>
+  <a-scene background="color: #FFFFFF">
+    
+    <!-- Cámara -->
+    <a-entity camera position="0 1.6 3" look-controls wasd-controls></a-entity>
+    
+    <!-- Luz ambiental -->
+    <a-entity light="type: ambient; color: #00000; intensity: 0.5"></a-entity>
+    
+    <!-- Luz direccional -->
+    <a-entity light="type: directional; color: #00000; intensity: 1" position="1 2 2"></a-entity>
+    
+    <!-- Suelo -->
+    <a-plane rotation="-90 0 0" width="10" height="10" color="#383533"></a-plane>
+    
+    <!-- Tu modelo .obj -->
+    <a-entity 
+      obj-model="obj: escultura; mtl: escultura" 
+      position="0 0 0" 
+      scale="0.5 0.5 0.5"
+      rotation="0 180 0">
+    </a-entity>
+    
+    <!-- Cielo -->
+    <a-sky color="#631202"></a-sky>
+    
+  </a-scene>
+</body>
+</html>
+
